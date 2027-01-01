@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Letter Helper</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Letter Helper</h1>
+    <p>See what an official letter wants from you, by when, and where it says so.</p>
+  </header>
+  <p id="mode" class="mode" hidden></p>
+  <main>
+    <section class="letter" aria-label="Your letter">
+      <form id="form">
+        <label for="letter">Paste your letter</label>
+        <textarea id="letter" rows="20" spellcheck="false" placeholder="Paste the whole letter here, including the date at the top."></textarea>
+        <div class="row">
+          <span>Or try a made-up one:</span>
+          <button type="button" class="link" data-sample="water">Water bill</button>
+          <button type="button" class="link" data-sample="school">School trip</button>
+        </div>
+        <div class="row">
+          <label id="language-row" hidden>Explain in <select id="language"></select></label>
+          <button id="go" type="submit">Explain this letter</button>
+        </div>
+      </form>
+      <div id="reader" hidden>
+        <div class="row between"><h2>Your letter</h2><button type="button" class="link" id="edit">Change letter</button></div>
+        <div id="paper" class="paper" tabindex="0" aria-label="Letter text"></div>
+      </div>
+    </section>
+    <section id="results" aria-live="polite" aria-label="Explanation">
+      <p class="empty">What you have to do will show up here.</p>
+    </section>
+  </main>
+</body>
+</html>
