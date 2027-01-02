@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Keep real bank statements out of git. Only the made-up sample is tracked.
+*.csv
+!sample_statement.csv
